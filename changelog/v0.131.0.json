@@ -1,0 +1,20 @@
+{
+    "New cosmetics!": "新配饰!",
+    "Added new mane type – side manes": "新增鬃毛类型 – 侧鬃",
+    "Added new cosmetics:": "新增配饰:",
+    "\u00A0\u00A05 upper side manes": "\u00A0\u00A05 种上侧鬃",
+    "\u00A0\u00A04 lower side manes\u0020": "\u00A0\u00A04 种下侧鬃\u0020",
+    "\u00A0\u00A0Laurel forehead accessory": "\u00A0\u00A0月桂额头配饰",
+    "\u00A0\u00A0Headband forehead accessory": "\u00A0\u00A0头带额头配饰",
+    "\u00A0\u00A07 upper side mane variants": "\u00A0\u00A07 种上侧鬃变体",
+    "\u00A0\u00A012 lower side mane variants": "\u00A0\u00A012 种下侧鬃变体",
+    "\u00A0\u00A0Laurel forehead accessory variant": "\u00A0\u00A0月桂额头配饰变体",
+    "\u00A0\u00A02 headband forehead accessory variants": "\u00A0\u00A02 种头带额头配饰变体",
+    "\u00A0\u00A04 back mane variants": "\u00A0\u00A04 种后鬃变体",
+    "Fixed some trees not spawning falling leaves": "修复部分树木不生成落叶的问题",
+    "Fixed various UI issues": "修复多种 UI 问题",
+    "Fixed some map errors": "修复部分地图错误",
+    "Optimized character editor performance": "优化角色编辑器性能",
+    "Optimized game performance": "优化游戏性能",
+    "Optimized server performance": "优化服务器性能"
+}
